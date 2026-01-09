@@ -1,0 +1,237 @@
+[
+  {
+    "category": "Pose",
+    "name": "Mountain Pose (Tadasana)",
+    "description": "A foundational standing pose that improves posture and balance.",
+    "benefits": ["Improves posture", "Strengthens thighs, knees, and ankles", "Firms abdomen and buttocks"],
+    "common_mistakes": ["Locking knees", "Arching back too much", "Hunching shoulders"],
+    "safety_guidelines": "Generally safe for everyone. If you have low blood pressure, move slowly to avoid dizziness."
+  },
+  {
+    "category": "Pose",
+    "name": "Downward-Facing Dog (Adho Mukha Svanasana)",
+    "description": "An inversion that stretches the hamstrings and strengthens the upper body.",
+    "benefits": ["Calms the brain", "Energizes the body", "Stretches shoulders, hamstrings, calves, and hands"],
+    "contraindications": ["Carpal tunnel syndrome", "Late-term pregnancy", "High blood pressure (if uncontrolled)"],
+    "safety_guidelines": "Avoid if you have severe wrist pain. Do not hang your head; keep it between your upper arms."
+  },
+  {
+    "category": "Pose",
+    "name": "Child's Pose (Balasana)",
+    "description": "A resting pose to calm the mind and stretch the back.",
+    "benefits": ["Gently stretches hips, thighs, and ankles", "Calms the brain and helps relieve stress and fatigue", "Relieves back and neck pain when done with head and torso supported"],
+    "contraindications": ["Diarrhea", "Pregnancy (widen knees)", "Knee injury"],
+    "safety_guidelines": "If you have knee injuries, avoid this pose or place a cushion between thighs and calves."
+  },
+  {
+    "category": "Pose",
+    "name": "Tree Pose (Vrksasana)",
+    "description": "A balancing pose that strengthens legs and core.",
+    "benefits": ["Strengthens thighs, calves, ankles, and spine", "Stretches the groins and inner thighs, chest and shoulders", "Improves sense of balance"],
+    "contraindications": ["Headache", "Insomnia", "Low blood pressure"],
+    "safety_guidelines": "Use a wall for support if you are new to this pose to avoid falling."
+  },
+  {
+    "category": "Pose",
+    "name": "Savasana (Corpse Pose)",
+    "description": "A total relaxation pose usually performed at the end of a session.",
+    "benefits": ["Calms the brain and helps relieve stress and mild depression", "Relaxes the body", "Reduces headache, fatigue, and insomnia"],
+    "contraindications": ["None generally, but back injury requires knee support"],
+    "safety_guidelines": "If you have back pain, place a rolled blanket or bolster under your knees."
+  },
+  {
+    "category": "Pose",
+    "name": "Warrior I (Virabhadrasana I)",
+    "description": "A powerful standing pose that builds strength and stamina throughout the legs and core.",
+    "benefits": ["Strengthens shoulders, arms, legs, ankles, and back", "Opens chest and lungs", "Improves focus, balance, and stability"],
+    "common_mistakes": ["Front knee extending past ankle", "Back foot not angled properly", "Hips not squared to the front"],
+    "contraindications": ["High blood pressure", "Heart problems", "Shoulder injuries"],
+    "safety_guidelines": "Keep your front knee directly over your ankle. If you have shoulder problems, keep arms parallel rather than overhead."
+  },
+  {
+    "category": "Pose",
+    "name": "Warrior II (Virabhadrasana II)",
+    "description": "A standing pose that builds strength while improving concentration and balance.",
+    "benefits": ["Strengthens and stretches legs and ankles", "Stretches groins, chest, and shoulders", "Stimulates abdominal organs", "Increases stamina"],
+    "common_mistakes": ["Front knee collapsing inward", "Leaning torso forward", "Shoulders hunched"],
+    "contraindications": ["Diarrhea", "High blood pressure", "Neck problems (don't turn head, look forward)"],
+    "safety_guidelines": "Ensure your front knee stays aligned over your ankle and doesn't collapse inward."
+  },
+  {
+    "category": "Pose",
+    "name": "Triangle Pose (Trikonasana)",
+    "description": "A standing pose that stretches the sides of the body while strengthening the legs.",
+    "benefits": ["Stretches and strengthens thighs, knees, and ankles", "Stretches hips, groins, hamstrings, calves, shoulders, chest, and spine", "Improves digestion", "Helps relieve stress"],
+    "common_mistakes": ["Overreaching and collapsing the side body", "Locking the front knee", "Letting front hip drop forward"],
+    "contraindications": ["Diarrhea", "Headache", "Low blood pressure", "Heart conditions"],
+    "safety_guidelines": "If you have high blood pressure, turn your head to look downward. Use a block under your bottom hand if you can't reach the floor."
+  },
+  {
+    "category": "Pose",
+    "name": "Plank Pose (Phalakasana)",
+    "description": "A foundational arm balance that builds core and upper body strength.",
+    "benefits": ["Strengthens arms, wrists, and spine", "Tones the abdomen", "Builds endurance"],
+    "common_mistakes": ["Hips sagging or lifted too high", "Head dropping", "Shoulders collapsing"],
+    "contraindications": ["Carpal tunnel syndrome", "Severe wrist injury"],
+    "safety_guidelines": "Keep your body in a straight line from head to heels. If wrists are sensitive, practice on forearms instead."
+  },
+  {
+    "category": "Pose",
+    "name": "Cobra Pose (Bhujangasana)",
+    "description": "A gentle backbend that opens the chest and strengthens the spine.",
+    "benefits": ["Strengthens the spine", "Stretches chest, lungs, shoulders, and abdomen", "Firms the buttocks", "Helps relieve stress and fatigue"],
+    "common_mistakes": ["Overarching the lower back", "Shoulders hunched to ears", "Elbows splaying out"],
+    "contraindications": ["Back injury", "Carpal tunnel syndrome", "Headache", "Pregnancy"],
+    "safety_guidelines": "Keep the lift low and focus on lengthening rather than height. Don't force your back to bend more than is comfortable."
+  },
+  {
+    "category": "Pose",
+    "name": "Bridge Pose (Setu Bandha Sarvangasana)",
+    "description": "A backbend that opens the chest and stretches the spine.",
+    "benefits": ["Stretches chest, neck, and spine", "Calms the brain and helps alleviate stress", "Stimulates abdominal organs, lungs, and thyroid", "Strengthens legs and glutes"],
+    "common_mistakes": ["Knees splaying out", "Lifting too high too quickly", "Neck turning"],
+    "contraindications": ["Neck injury"],
+    "safety_guidelines": "Keep your neck still and don't turn your head. Press firmly into your feet and keep knees hip-width apart."
+  },
+  {
+    "category": "Pose",
+    "name": "Cat-Cow Pose (Marjaryasana-Bitilasana)",
+    "description": "A gentle flow between two poses that warms the body and brings flexibility to the spine.",
+    "benefits": ["Stretches the back torso and neck", "Provides a gentle massage to spine and belly organs", "Improves posture and balance", "Creates emotional balance"],
+    "common_mistakes": ["Moving too quickly", "Not coordinating breath with movement", "Overarching neck"],
+    "contraindications": ["Neck injury (keep head in line with torso)"],
+    "safety_guidelines": "Move slowly and smoothly with your breath. If you have knee sensitivity, place a blanket under your knees."
+  },
+  {
+    "category": "Pose",
+    "name": "Pigeon Pose (Eka Pada Rajakapotasana)",
+    "description": "A deep hip opener that stretches the hip flexors and glutes.",
+    "benefits": ["Stretches thighs, groins, back, piriformis, and psoas", "Opens the shoulders and chest", "Stimulates abdominal organs"],
+    "common_mistakes": ["Sitting unevenly on hips", "Front knee twisted", "Forcing the stretch"],
+    "contraindications": ["Knee injury", "Ankle injury", "Sacroiliac injury"],
+    "safety_guidelines": "Use props under your hip if it doesn't rest on the floor. Never force your knee; adjust the angle if you feel pain."
+  },
+  {
+    "category": "Pose",
+    "name": "Seated Forward Bend (Paschimottanasana)",
+    "description": "A calming forward fold that stretches the entire back of the body.",
+    "benefits": ["Stretches spine, shoulders, and hamstrings", "Calms the brain and helps relieve stress", "Improves digestion", "Relieves symptoms of menopause and menstrual discomfort"],
+    "common_mistakes": ["Rounding the back excessively", "Pulling with arms instead of folding from hips", "Forcing the stretch"],
+    "contraindications": ["Asthma", "Diarrhea", "Back injury"],
+    "safety_guidelines": "Focus on lengthening the spine rather than how far you can fold. Use a strap around feet if needed."
+  },
+  {
+    "category": "Pose",
+    "name": "Chair Pose (Utkatasana)",
+    "description": "A standing pose that strengthens the legs and challenges balance.",
+    "benefits": ["Strengthens ankles, thighs, calves, and spine", "Stretches shoulders and chest", "Stimulates abdominal organs and heart"],
+    "common_mistakes": ["Knees extending past toes", "Arching lower back", "Weight in toes instead of heels"],
+    "contraindications": ["Headache", "Insomnia", "Low blood pressure"],
+    "safety_guidelines": "Keep your weight in your heels and knees behind your toes. If you have shoulder issues, keep arms parallel rather than overhead."
+  },
+  {
+    "category": "Pose",
+    "name": "Extended Side Angle Pose (Utthita Parsvakonasana)",
+    "description": "A standing pose that combines a deep lunge with a side stretch.",
+    "benefits": ["Strengthens legs, knees, and ankles", "Stretches groins, spine, waist, chest, lungs, and shoulders", "Increases stamina"],
+    "common_mistakes": ["Front knee collapsing inward", "Torso leaning forward", "Bottom shoulder rounding forward"],
+    "contraindications": ["Headache", "High or low blood pressure", "Insomnia"],
+    "safety_guidelines": "Keep your front knee aligned over your ankle. Use a block under your bottom hand if needed."
+  },
+  {
+    "category": "Pose",
+    "name": "Camel Pose (Ustrasana)",
+    "description": "An intermediate backbend that opens the entire front of the body.",
+    "benefits": ["Stretches entire front of body, ankles, thighs, groins, abdomen, chest, and throat", "Strengthens back muscles", "Improves posture"],
+    "common_mistakes": ["Compressing lower back", "Dropping head back too far", "Hips moving forward of knees"],
+    "contraindications": ["High or low blood pressure", "Migraine", "Insomnia", "Serious low back or neck injury"],
+    "safety_guidelines": "Keep your hips over your knees. Tuck your chin slightly if dropping the head back strains your neck."
+  },
+  {
+    "category": "Pose",
+    "name": "Boat Pose (Navasana)",
+    "description": "A core-strengthening pose that challenges balance and builds abdominal strength.",
+    "benefits": ["Strengthens abdomen, hip flexors, and spine", "Stimulates kidneys, thyroid, prostate glands, and intestines", "Helps relieve stress", "Improves digestion"],
+    "common_mistakes": ["Rounding the spine", "Holding breath", "Shoulders hunched"],
+    "contraindications": ["Asthma", "Diarrhea", "Headache", "Heart problems", "Insomnia", "Low blood pressure", "Menstruation", "Pregnancy"],
+    "safety_guidelines": "Keep your spine long and chest lifted. Bend your knees if needed to maintain proper form."
+  },
+  {
+    "category": "Pose",
+    "name": "Warrior III (Virabhadrasana III)",
+    "description": "A challenging balancing pose that strengthens the entire body.",
+    "benefits": ["Strengthens ankles, legs, shoulders, and back muscles", "Tones the abdomen", "Improves balance and posture"],
+    "common_mistakes": ["Hips not level", "Standing leg locked", "Torso and leg not parallel to floor"],
+    "contraindications": ["High blood pressure"],
+    "safety_guidelines": "Use a wall or chair for support when learning. Keep your standing leg slightly bent to protect the knee."
+  },
+  {
+    "category": "Pose",
+    "name": "Half Lord of the Fishes Pose (Ardha Matsyendrasana)",
+    "description": "A seated spinal twist that improves flexibility and aids digestion.",
+    "benefits": ["Stretches shoulders, hips, and neck", "Energizes the spine", "Stimulates digestive fire", "Relieves menstrual discomfort, fatigue, and backache"],
+    "common_mistakes": ["Rounding the spine", "Forcing the twist", "Lifting the opposite hip"],
+    "contraindications": ["Back injury", "Pregnancy (only with teacher supervision)"],
+    "safety_guidelines": "Twist from your belly, not your shoulders. Keep both sitting bones grounded. Use a blanket under your hips if needed."
+  },
+  {
+    "category": "Pose",
+    "name": "Legs-Up-The-Wall Pose (Viparita Karani)",
+    "description": "A gentle inversion that promotes relaxation and circulation.",
+    "benefits": ["Relieves tired or cramped legs and feet", "Gently stretches back of legs, front torso, and back of neck", "Relieves mild backache", "Calms anxiety"],
+    "common_mistakes": ["Being too far or too close to the wall", "Not supporting lower back", "Legs too tense"],
+    "contraindications": ["Serious eye problems (glaucoma)", "Serious neck or back injury"],
+    "safety_guidelines": "Use a folded blanket or bolster under your pelvis for support. Keep your legs relaxed against the wall."
+  },
+  {
+    "category": "Pose",
+    "name": "Happy Baby Pose (Ananda Balasana)",
+    "description": "A gentle hip opener performed lying on the back.",
+    "benefits": ["Stretches inner groins and back spine", "Calms the brain and helps relieve stress and fatigue"],
+    "common_mistakes": ["Tensing shoulders", "Lower back lifting off floor", "Forcing knees down"],
+    "contraindications": ["Knee injury", "Pregnancy", "Neck injury"],
+    "safety_guidelines": "Keep your lower back on the floor. If you can't reach your feet, use a strap around each sole."
+  },
+  {
+    "category": "Pose",
+    "name": "Eagle Pose (Garudasana)",
+    "description": "A standing balance pose that involves wrapping the arms and legs.",
+    "benefits": ["Strengthens ankles and calves", "Stretches thighs, hips, shoulders, and upper back", "Improves concentration and balance"],
+    "common_mistakes": ["Perching on standing leg", "Leaning too far forward", "Not wrapping limbs enough"],
+    "contraindications": ["Knee injury", "Ankle injury", "Pregnancy (balance concerns)"],
+    "safety_guidelines": "Focus on the standing leg bend rather than how tightly you can wrap. Use a wall for balance if needed."
+  },
+  {
+    "category": "Pose",
+    "name": "Low Lunge (Anjaneyasana)",
+    "description": "A deep hip flexor stretch that also opens the chest.",
+    "benefits": ["Stretches hip flexors and quadriceps", "Opens chest and shoulders", "Strengthens legs"],
+    "common_mistakes": ["Front knee extending past ankle", "Sinking into lower back", "Back knee too far back"],
+    "contraindications": ["Knee injury", "High blood pressure (with arms raised)"],
+    "safety_guidelines": "Place a blanket under your back knee for cushioning. Keep your front knee directly over your ankle."
+  },
+  {
+    "category": "Pose",
+    "name": "Sphinx Pose (Salamba Bhujangasana)",
+    "description": "A gentle backbend that strengthens the spine and opens the chest.",
+    "benefits": ["Strengthens the spine", "Stretches chest, lungs, shoulders, and abdomen", "Stimulates abdominal organs", "Opens the heart and lungs"],
+    "common_mistakes": ["Shoulders hunched", "Ribs flaring", "Elbows too far forward"],
+    "contraindications": ["Back injury", "Headache"],
+    "safety_guidelines": "Keep your elbows directly under your shoulders. Engage your legs to protect your lower back."
+  },
+  {
+    "category": "Safety Profile",
+    "topic": "General Yoga Safety",
+    "content": "Yoga is generally safe, but incorrect form can lead to injury. Always listen to your body. 'No pain, no gain' does NOT apply to yoga. Sharp or shooting pain is a warning signal to stop immediately."
+  },
+  {
+    "category": "Safety Profile",
+    "topic": "Neck Injuries",
+    "content": "Avoid Headstand (Sirsasana) and Shoulderstand (Sarvangasana) if you have any neck issues or injuries. Fish pose should also be practiced with extreme caution."
+  },
+  {
+    "category": "Safety Profile",
+    "topic": "Pregnancy",
+    "content": "Avoid lying on your stomach (prone poses) after the first trimester. Avoid deep twists and inversions unless guided by a specialist. Balance poses should be done near a wall."
+  }
+]
