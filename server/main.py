@@ -51,7 +51,7 @@ async def chat(request: ChatRequest):
         if not safety_check["isSafe"]:
             # Log unsafe query (if DB available)
             try:
-                logs_collection = get_logs_collection()
+                logs_collection = await get_logs_collection()
                 await logs_collection.insert_one({
                     "query": query,
                     "response": safety_check["message"],
@@ -76,7 +76,7 @@ async def chat(request: ChatRequest):
 
         # 3. Log Interaction (if DB available)
         try:
-            logs_collection = get_logs_collection()
+            logs_collection = await get_logs_collection()
             await logs_collection.insert_one({
                 "query": query,
                 "response": response_text,
@@ -103,7 +103,7 @@ async def feedback(request: FeedbackRequest):
     """Handle user feedback on responses"""
     try:
         # Log feedback if DB is available
-        logs_collection = get_logs_collection()
+        logs_collection = await get_logs_collection()
         await logs_collection.insert_one({
             "query": request.query,
             "feedback": request.feedback,

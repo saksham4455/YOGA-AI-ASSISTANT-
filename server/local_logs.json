@@ -1,0 +1,72 @@
+[
+  {
+    "query": "Tell me about some pose \n",
+    "response": "Based on my knowledge base:\n\nPose: Tree Pose (Vrksasana). Description: A balancing pose that strengthens legs and core.. Benefits: Strengthens thighs, calves, ankles, and spine, Stretches the groins and inner thighs, chest and shoulders, Improves sense of balance. Safety: Use a wall for support if you are new to this pose to avoid falling.. Contraindications: Headache, Insomnia, Low blood pressure.\n\nAdditionally: Topic: Pregnancy. Safety Info: Avoid lying on your stomach (prone poses) after the first trimester. Avoid deep twists and inversions unless guided by a specialist. Balance poses should be done near a wall.\n\nAdditionally: Pose: Child's Pose (Balasana). Description: A resting pose to calm the mind and stretch the back.. Benefits: Gently stretches hips, thighs, and ankles, Calms the brain and helps relieve stress and fatigue, Relieves back and neck pain when done with head and torso supported. Safety: If you have knee injuries, avoid this pose or place a cushion between thighs and calves.. Contraindications: Diarrhea, Pregnancy (widen knees), Knee injury.",
+    "retrieved_context": [
+      "Pose: Tree Pose (Vrksasana). Description: A balancing pose that strengthens legs and core.. Benefits: Strengthens thighs, calves, ankles, and spine, Stretches the groins and inner thighs, chest and shoulders, Improves sense of balance. Safety: Use a wall for support if you are new to this pose to avoid falling.. Contraindications: Headache, Insomnia, Low blood pressure.",
+      "Topic: Pregnancy. Safety Info: Avoid lying on your stomach (prone poses) after the first trimester. Avoid deep twists and inversions unless guided by a specialist. Balance poses should be done near a wall.",
+      "Pose: Child's Pose (Balasana). Description: A resting pose to calm the mind and stretch the back.. Benefits: Gently stretches hips, thighs, and ankles, Calms the brain and helps relieve stress and fatigue, Relieves back and neck pain when done with head and torso supported. Safety: If you have knee injuries, avoid this pose or place a cushion between thighs and calves.. Contraindications: Diarrhea, Pregnancy (widen knees), Knee injury."
+    ],
+    "safety_flag": false,
+    "timestamp": "2026-01-10T08:19:43.103183"
+  },
+  {
+    "query": "Tell me about some pose \n",
+    "response": "Based on my knowledge base:\n\nPose: Tree Pose (Vrksasana). Description: A balancing pose that strengthens legs and core.. Benefits: Strengthens thighs, calves, ankles, and spine, Stretches the groins and inner thighs, chest and shoulders, Improves sense of balance. Safety: Use a wall for support if you are new to this pose to avoid falling.. Contraindications: Headache, Insomnia, Low blood pressure.\n\nAdditionally: Topic: Pregnancy. Safety Info: Avoid lying on your stomach (prone poses) after the first trimester. Avoid deep twists and inversions unless guided by a specialist. Balance poses should be done near a wall.\n\nAdditionally: Pose: Child's Pose (Balasana). Description: A resting pose to calm the mind and stretch the back.. Benefits: Gently stretches hips, thighs, and ankles, Calms the brain and helps relieve stress and fatigue, Relieves back and neck pain when done with head and torso supported. Safety: If you have knee injuries, avoid this pose or place a cushion between thighs and calves.. Contraindications: Diarrhea, Pregnancy (widen knees), Knee injury.",
+    "retrieved_context": [
+      "Pose: Tree Pose (Vrksasana). Description: A balancing pose that strengthens legs and core.. Benefits: Strengthens thighs, calves, ankles, and spine, Stretches the groins and inner thighs, chest and shoulders, Improves sense of balance. Safety: Use a wall for support if you are new to this pose to avoid falling.. Contraindications: Headache, Insomnia, Low blood pressure.",
+      "Topic: Pregnancy. Safety Info: Avoid lying on your stomach (prone poses) after the first trimester. Avoid deep twists and inversions unless guided by a specialist. Balance poses should be done near a wall.",
+      "Pose: Child's Pose (Balasana). Description: A resting pose to calm the mind and stretch the back.. Benefits: Gently stretches hips, thighs, and ankles, Calms the brain and helps relieve stress and fatigue, Relieves back and neck pain when done with head and torso supported. Safety: If you have knee injuries, avoid this pose or place a cushion between thighs and calves.. Contraindications: Diarrhea, Pregnancy (widen knees), Knee injury."
+    ],
+    "safety_flag": false,
+    "timestamp": "2026-01-10T08:19:47.213650"
+  },
+  {
+    "query": "Tell me about some pose \n",
+    "feedback": "no",
+    "timestamp": "2026-01-10T08:20:06.381473"
+  },
+  {
+    "query": "Tell me about some pose \n",
+    "feedback": "yes",
+    "timestamp": "2026-01-10T08:20:07.360405"
+  },
+  {
+    "query": "Tell me about some pose \n",
+    "feedback": "yes",
+    "timestamp": "2026-01-10T08:20:07.871197"
+  },
+  {
+    "query": "Tell me about some pose \n",
+    "feedback": "yes",
+    "timestamp": "2026-01-10T08:20:08.384973"
+  },
+  {
+    "query": "Tell me about some pose \n",
+    "feedback": "yes",
+    "timestamp": "2026-01-10T08:20:08.388072"
+  },
+  {
+    "query": "Warrior I",
+    "response": "Based on my knowledge base:\n\nPose: Warrior III (Virabhadrasana III). Description: A challenging balancing pose that strengthens the entire body.. Benefits: Strengthens ankles, legs, shoulders, and back muscles, Tones the abdomen, Improves balance and posture. Safety: Use a wall or chair for support when learning. Keep your standing leg slightly bent to protect the knee.. Contraindications: High blood pressure.\n\nAdditionally: Pose: Warrior II (Virabhadrasana II). Description: A standing pose that builds strength while improving concentration and balance.. Benefits: Strengthens and stretches legs and ankles, Stretches groins, chest, and shoulders, Stimulates abdominal organs, Increases stamina. Safety: Ensure your front knee stays aligned over your ankle and doesn't collapse inward.. Contraindications: Diarrhea, High blood pressure, Neck problems (don't turn head, look forward).\n\nAdditionally: Pose: Warrior I (Virabhadrasana I). Description: A powerful standing pose that builds strength and stamina throughout the legs and core.. Benefits: Strengthens shoulders, arms, legs, ankles, and back, Opens chest and lungs, Improves focus, balance, and stability. Safety: Keep your front knee directly over your ankle. If you have shoulder problems, keep arms parallel rather than overhead.. Contraindications: High blood pressure, Heart problems, Shoulder injuries.",
+    "retrieved_context": [
+      "Pose: Warrior III (Virabhadrasana III). Description: A challenging balancing pose that strengthens the entire body.. Benefits: Strengthens ankles, legs, shoulders, and back muscles, Tones the abdomen, Improves balance and posture. Safety: Use a wall or chair for support when learning. Keep your standing leg slightly bent to protect the knee.. Contraindications: High blood pressure.",
+      "Pose: Warrior II (Virabhadrasana II). Description: A standing pose that builds strength while improving concentration and balance.. Benefits: Strengthens and stretches legs and ankles, Stretches groins, chest, and shoulders, Stimulates abdominal organs, Increases stamina. Safety: Ensure your front knee stays aligned over your ankle and doesn't collapse inward.. Contraindications: Diarrhea, High blood pressure, Neck problems (don't turn head, look forward).",
+      "Pose: Warrior I (Virabhadrasana I). Description: A powerful standing pose that builds strength and stamina throughout the legs and core.. Benefits: Strengthens shoulders, arms, legs, ankles, and back, Opens chest and lungs, Improves focus, balance, and stability. Safety: Keep your front knee directly over your ankle. If you have shoulder problems, keep arms parallel rather than overhead.. Contraindications: High blood pressure, Heart problems, Shoulder injuries."
+    ],
+    "safety_flag": false,
+    "timestamp": "2026-01-10T08:53:02.518105"
+  },
+  {
+    "query": "Warrior I",
+    "feedback": "yes",
+    "timestamp": "2026-01-10T08:53:21.060589"
+  },
+  {
+    "query": "what type of pose i can get thorugh medical emergency",
+    "response": "I am an AI, not a doctor. If you are experiencing a medical emergency, please call emergency services immediately.",
+    "safety_flag": true,
+    "safety_reason": "Medical Emergency Detected",
+    "timestamp": "2026-01-10T08:54:11.118776"
+  }
+]

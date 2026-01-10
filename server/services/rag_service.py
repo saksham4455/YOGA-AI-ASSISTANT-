@@ -53,7 +53,7 @@ def generate_response(query: str, top_docs: List[Dict[str, Any]]) -> str:
     # Add safety reminder if relevant
     query_lower = query.lower()
     if any(word in query_lower for word in ['safe', 'danger', 'injury', 'risk', 'contraindication']):
-        response += ("\n\n⚠️ Remember: Always consult with a healthcare provider before starting "
+        response += ("\n\n Remember: Always consult with a healthcare provider before starting "
                     "any new exercise program, especially if you have existing health conditions.")
     
     return response
